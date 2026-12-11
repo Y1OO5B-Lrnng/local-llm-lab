@@ -1,0 +1,18 @@
+# model 가중치와 adapter
+*.gguf
+*.safetensors
+*.bin
+*.npz
+adapters/
+
+# Python 환경과 cache
+.venv/
+__pycache__/
+.cache/
+
+# 학습 데이터 원본과 봉인 세트 원문 (hash만 올림)
+data/raw/
+data/sealed/
+
+# macOS
+.DS_Store
